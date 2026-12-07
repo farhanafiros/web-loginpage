@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+body.dark {
+    background: #141313;
+}
+
+body.light {
+    background: white;
+}
+
+
+/* Login container */
+
+.login-container {
+    background: #141313;
+    width: 360px;
+    padding: 30px;
+    border-radius: 15px;
+    color: #ece9e9;
+}
+
+body.light .login-container {
+    background: #fff;
+    color: #000;
+}
+
+
+/* Headings */
+
+h2,
+h3 {
+    text-align: center;
+}
+
+
+/* Input group */
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+
+/* Input */
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: rgb(13, 13, 13);
+    color: #0f0;
+}
+
+body.light input {
+    background: #ddd;
+    color: #000;
+}
+
+
+/* Password */
+
+.password-box {
+    display: flex;
+    align-items: center;
+}
+
+.password-box span {
+    margin-left: -30px;
+    cursor: pointer;
+}
+
+
+/* Button */
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: rgb(245, 246, 245);
+    border: none;
+    border-radius: 10px;
+    color: rgb(10, 217, 79);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* Links */
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.links a {
+    color: #ff9500;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+
+/* Error */
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+
+/* OTP */
+
+.otp-box {
+    margin-top: 20px;
+}
+
+
+/* Hidden */
+
+.hidden {
+    display: none;
+}
+
+
+/* Theme button */
+
+.toggle-theme {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
